@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>JAVA</title>
+    
+</head>
+
+<body>
+    <h1><strong>JAVA INTRODUCTION</strong> <span>(Java Basic)</span></h1>
+      
+    <h2>Table of Contents</h2>
+    <p>
+        <a>1. Java Introduction</a> <br>
+        <a>2. Function </a> <br>
+        <a>3. Variable</a> <br>
+        <a>4. Operators</a> <br>
+        <a> 5. Control Statements</a> <br>
+        <a>6. Method (Types)</a> <br>
+        <a>7. Class</a> <br>
+        <a>8. Object</a> <br>
+        <a>9. Constructor</a> <br>
+        <a>10. Method</a>
+    </p>
+
+    <div>
+        <p>
+        <h2> Introduction to Java</h2>
+        <h3>1)Describe :</h3>
+    </div>
+
+    <p><b>Java</b> is a <strong>high-level, object-oriented programming language developed by Sun Microsystems (now
+            owned by Oracle) </strong>in
+        the <u>mid-1990s</u>. It is designed to be platform-independent, meaning that Java programs can run on any
+        device
+        equipped with the<em> Java Virtual Machine (JVM)</em>. Java follows the principle of <mark>"Write Once, Run
+            Anywhere" (WORA).</mark>
+    </p>
+    <div><b>
+            <h3>Key features of Java:</h3>
+        </b></div>
+    <br>
+    <p><span><b>Platform Independence:</b>Java code is compiled into bytecode, which the JVM interprets.
+            <br>
+    </p>
+
+    <p><b>Object-Oriented:</b> Supports concepts like classes, objects, inheritance, polymorphism, encapsulation, and
+        abstraction.
+
+        <br>
+    </p>
+
+    <p> <b>Robust and Secure:</b> Strong memory management, exception handling, and security features.
+        <br>
+    </p>
+
+    <p> <b>Multithreaded:</b> Supports concurrent execution of two or more threads.
+        <br>
+    </p>
+
+    <b>Automatic Garbage Collection: </b><a>Manages memory automatically.</a></span>
+
+
+    <hr>
+
+
+    <h3>2)JDK/JVM/JRE in Java :</h3>
+    <h4>Here is an explanation of JDK, JVM, and JRE in Java:</h4>
+
+    <h5>A)JDK <b>(Java Development Kit)</b></h5>
+    <p>It is a full-featured software development kit used to <mark>develop Java applications.</mark></p>
+<h6>Points.......................</h6>
+    <p>Includes the JRE <Strong>(Java Runtime Environment),</Strong>
+        <br>
+        an interpreter/loader<u> (Java Virtual Machine), </u> a compiler (javac),
+        and various development tools like <em><b>debugger, documentation generator, etc.</b></em></p>
+        
+    <p>Used by <b>developers to write, compile, and debug Java programs.</b></p>
+
+    <h5>B)JRE<b>(Java Runtime Environment)</b></h5>
+
+    <p>It provides the <u>libraries, Java Virtual Machine (JVM),
+         and other components to run applications written </u>
+    in Java.</p>
+    <h6>Points.....................</h6>
+      <p>  It does not include development tools like a <b>compiler or debugger.</b>
+        Used by end-users to <mark>run Java applications.</mark></p>
+
+    <h5>C)JVM <b>(Java Virtual Machine)</b></h5>
+    <h6>Points...................</h6>
+    <p>It is an<b><mark>abstract machine that enables your computer to run Java programs.</mark></b>
+        It loads the compiled bytecode <u>(.class files) </u>and executes it.</p>
+        
+     <p> <b>JVM </b> <mark><strong>platform-dependent,</strong></mark> meaning there is a different JVM implementation for each operating system,
+         but the bytecode is <u>platform-independent.</u></p>
+       
+       <p> Responsible for memory management, garbage collection, and security.</p>
+
+
+<hr>
+
+    <h3>3)Variable in java :</h3>
+
+    <p><b>A variable</b> is a container that <Strong>holds data values during program execution.</Strong>
+        Each variable in Java has a type that determines the kind of data it can store <input type="text"
+            placeholder="(e.g., int, double, char, String)">.
+        <br>
+        <mark>Variables must be declared before use.</mark>
+    </p>
+
+    <h4>Java supports different types of variables: </h4>
+    <p><b>Local variables:</b> Declared inside methods and accessible only within them.
+        <br>
+        <b>Instance variables:</b> Declared inside a class but outside methods; each object has its own copy.
+        <br>
+        <b>Static variables: </b> Declared with the static keyword; shared among all instances of a class.
+
+        <br>
+    <h5><b>Variables can be initialized at the time of declaration or later.</b></h5>
+    </p>
+    <hr>
+
+
+    <h3>4)Operators in Java : </h3>
+    <p>Operators are special symbols that perform operations on variables and values.</p>
+
+    <h5><b>Java supports several types of operators :</b></h5>
+    <br>
+
+
+    <p><b>Arithmetic operators: </b> <mark>+, -, *, /, %</mark> mathematical calculations.
+        <br>
+    </p>
+
+    <p><b>Relational operators: </b> <mark>=, !=, >, <,>=, <=< /mark> for comparisons.
+                    <br></P>
+
+    <p><b>Logical operators: </b> <mark>&& (AND), || (OR), ! (NOT) </mark> boolean logic.
+
+        <br>
+    </p>
+
+    <p><b>Assignment operators: </b> <mark>=, +=, -=, *=, /=, etc.,</mark> for assigning values.
+
+        <br>
+    </p>
+
+    <p><b>Unary operators: </b> <mark>++, -- ,</mark>for incrementing or decrementing.
+
+        <br>
+    </p>
+
+    <p><b>Bitwise operators: </b> <mark> &, |, ^, ~, <<,>>, >>> </mark> bit-level operations.
+    </p>
+
+    <h5>Examples</h5>
+    <pre>
+int x = 5, y = 2;
+int sum = x + y;     
+boolean gt = x > y; 
+boolean both = (x > 0) && (y > 0); 
+x += 3;              
+    </pre>
+    </p>
+    <hr>
+
+
+    <h3>5)Control Statements :</h3>
+
+    <p><b>Control statements</b> manage the flow of execution in a program.</p>
+    <p> In java there are same statement which is used to control the flow of execution is known as control statement
+        java provides statement that can be used to<mark> control the flow of java.</mark></p>
+    <p>
+    <h4>Types include: </h4>
+
+    <b>Conditional statements: </b>if, if-else, switch — used to execute code based on conditions.
+    <br>
+    <b>Looping statements: </b> for, while, do-while — used to repeat code blocks.
+    <br>
+    <b>Branching statements: </b>break, continue, return — used to alter the flow inside loops or methods.</p>
+    <div id="control">
+
+        <p>
+        <h5>Example....</h5>
+        </p>
+        <pre>
+if (score >= 50) {
+    System.out.println("Pass");
+} else {
+    System.out.println("Try again");
+}
+
+for (int i = 0; i < 3; i++) {
+    if (i == 1) continue;
+    System.out.println(i);
+}
+    </pre>
+    </div>
+
+    <hr>
+
+
+
+    <h3>6)Method</h3>
+
+    <p><b>Methods</b> define the behavior of objects and encapsulate code for specific tasks.
+        <strong>A Method</strong> in Java is a block of code that performs a specific task, is reusable, and can be
+        called or invoked
+        from other parts of a program. Methods help in organizing code into modular, manageable sections,
+        improving<mark>
+            readability and maintainability.</mark>
+    </p>
+
+    <h4><u>They can be :</u></h4>
+    <b>Instance methods: </b>Operate on instance variables and require an object to be called.
+    <br>
+    <b> Static methods: </b> Belong to the class rather than any object and can be called without creating an instance.
+    <br>
+    Methods improve<strong> modularity and readability.</strong></p>
+    <p> <mark><strong>Instance methods</strong> need an object; <strong>static methods</strong> belong to the
+            class.</mark></p>
+
+    <h4>Benefits of Using Methods :</h4>
+
+    <b>Code Reusability: </b>Write once, use multiple times.
+    <br>
+
+    <b>Modularity:</b> Break complex problems into smaller, manageable parts.
+    <br>
+
+    <b>Maintainability:</b> Easier to update and debug.
+    <br>
+
+    <b>Abstraction:</b> Hide complex implementation details from the user.
+    <br>
+    <h5>Examples....</h5>
+    <pre>
+class MathBox {
+    int base = 10;             
+
+    int times(int n) {         
+        return base * n;
+    }
+
+    static int square(int n) {     
+        return n * n;
+    }
+}
+</pre>
+
+    <hr>
+
+
+    <h3>7) Class</h4>
+        <p><strong>A class </strong> is a blueprint or template for<mark> creating objects.</mark>
+            It defines properties <u>(fields/variables) </u> and <u>behaviors (methods) </u>
+            that the objects created from the class will have.</p>
+
+        <p> <b>Classes</b> support encapsulation by bundling data and methods.
+            Syntax includes the class keyword followed by the class name and a body enclosed in braces.
+        </p>
+        <p>
+            A class is a blueprint defining fields and methods. Use the <em>class</em> keyword.
+        </p>
+        <pre>
+        <h5>Examples.....</h5>
+
+class Person {
+    String name; 
+    void sayHi() { System.out.println("Hi, I'm " + name); }
+}
+    </pre>
+        <hr>
+
+
+        <h3>8)Object</h5>
+            <p><b>An Object</b> is an <Strong>instance of a class.</Strong>
+                It represents a real-world entity with state<em><mark> (attributes) and behavior (methods).</mark></em>
+            </p>
+            <p><b>Objects</b>are created using the new keyword followed by a constructor call.
+                Each object has its own copy of instance variables.
+            </p>
+            <p>
+                An object is an <u>instance</u> of a class, created with <code>new</code>.
+            </p>
+            <h5>Examples....</h5>
+            <pre>
+Person p = new Person();
+p.name = "Neha";
+p.sayHi();
+    </pre>
+            </div>
+
+            <hr>
+
+            <h3>9)Constructor</h3>
+            <p><b>A Constructor</b>is a special method used to <mark>initialize objects.</mark>
+
+                It has the same name as the<u> class and no return type.</u>
+
+                <b>Constructors</b>b>can be overloaded to provide different ways of initializing objects.
+                If no constructor is defined, Java provides a default no-argument constructor.
+                <b>Constructors</b> help set initial values for object attributes
+            </p>
+
+            <h5>Key Characteristics of Constructors:</h5>
+            <p><b>Same Name as Class:</b> constructor must have the exact same name as the class it belongs to.
+                <br>
+            </p>
+
+            <p><b>No Return Type:</b> Unlike methods, constructors do not have a return type, not even void.
+                <br>
+            </p>
+
+            <p><b>Automatically Called:</b> A constructor is automatically invoked when an object is created using the
+                new keyword.
+                <br>
+            </p>
+
+            <p> <b>Can be Overloaded: </b>Multiple constructors can exist in a class with different parameter lists
+                (constructor overloading).
+                <br>
+            </p>
+
+            <p><b>Used for Initialization:</b> Primarily used to initialize instance variables or perform setup tasks.
+            </p>
+
+            <b> Here, the constructor</b> <input type="text"
+                placeholder=".index Car(String model, int year) ">initializes the model and year fields when a new Car
+            object is created.
+
+            <hr>
+
+
+
+            <h3>10)Array</h3>
+            <p><b>An array</b> is a data structure in Java that stores a <u><mark>fixed-size sequence of elements of the
+                        same data type.</mark></u>
+                <b> Arrays </b> allow you to store multiple values in a single variable, instead of declaring separate
+                variables
+                for each value.
+            </p>
+            <h4>Key Characteristics of Arrays: </h4>
+            <p><b>Fixed Size:</b> The size of an array is defined when it is created and cannot be changed later.
+
+                <b> Homogeneous Elements: </b> elements in an array must be of the same data type (e.g., all integers,
+                all strings).
+                <br>
+                <b>Indexed Access:</b> Elements are accessed using an index, starting from 0 for the first element.
+                <br>
+                <b>Contiguous Memory:</b>Array elements are stored in contiguous memory locations, which allows
+                efficient access.
+            </p>
+
+            <p><b>Creating Arrays</b>
+
+                After declaration, <em><mark>an array using the new keyword and specify the size (number of
+                        elements):</mark></em>
+
+            <h5>Exapmles....</h5>
+            Run
+            Copy code
+            numbers = new int[5];
+            <u><b>declare and create an array in one statement:</b></u>
+            <br>
+
+            <p>Run
+                Copy code
+                int[] numbers = new int[5];
+                <b>Initializing Arrays</b>
+            </p>
+            <br>
+            <p><u><b>Arrays can be initialized at the time of declaration using curly braces {} with comma-separated
+                        values:</b></u>
+            </p>
+
+
+
+<div>
+    <h3>MCQ Questions...............</h3>
+    <p>
+        1) Java is <b>object-oriented</b>?
+        <input type="checkbox"> Yes
+        <input type="checkbox"> No
+    </p>
+    <p>
+       
+        2) Pick a <b>primitive example:</b>
+        <input type="radio" > int
+        <input type="radio" > String
+    </p>
+</div>
+
+<hr>
+<h3>Different Between Methods & Constructor </h3>
+
+<table border="1">
+  <tr><th>Methods</th><th>Constructors</th></tr>
+  <tr><td>Initialize an object </td><td>consists of java code to be executed</td></tr>
+  <tr><td>Must have a return type </td><td>Does not have return type </td></tr>
+</table>
+</body>
+ </html>
