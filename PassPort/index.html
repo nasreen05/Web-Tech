@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Passport Seva</title>
+    <link rel="icon" href="https://i.pinimg.com/736x/21/a4/25/21a4252f04c51afbe94a7542a4f169aa.jpg" type="image/x-icon">
+</head>
+
+<body>
+    <table border="0">
+        <td>
+            <img src="/image copy 6.png" alt="Passport Seva " width="80">
+        </td>
+        <td>
+            <h2>Passport Seva</h2>
+            <p>PSP Division<br>
+                Ministry of External Affairs, Government of India</p>
+        </td>
+    </table>
+    <br>
+    <h2>User Registration</h2>
+    <p><b>Important Information:</b> Passport application can be processed at any PSK/POPSK/PSLK WITHIN INDIA irrespective of
+        your residential address.</p>
+        <ul>
+<li><a href="https://portal1.passportindia.gov.in/AppOnlineProject/online/apptAvailStatus">Click here</a> to check the appointment availability at all PSK/POPSK/PSLK</li>
+  <li> <a href="https://portal2.passportindia.gov.in/AppOnlineProject/pdf/CIR_0186917_Y.pdf">Click here</a> to know more about Apply Anywhere in India scheme for Passport Services.</li>
+    </ul>
+    <br>
+    <form>
+        
+         <label for="">Register to apply at</label><br/>
+
+        <input type="radio" name="register" value="cpv"/>
+        <lable for ="CPV">CPV Delhi</lable><br/>
+
+        <input type="radio" name="register" value="passport" checked/>
+        <lable for ="Office">Passport Office</lable><br/> 
+        <br><br>
+
+        <label for="office">Passport Office (As per Present Residential Address)</label><br>
+        <select id="office" name="office">
+            <option value="">-- Select --</option>
+            <option value="delhi">Delhi</option>
+            <option value="mumbai">Mumbai</option>
+            <option value="chennai">Chennai</option>
+            <option value="kolkata">Kolkata</option>
+        </select>
+        <br><br>
+
+        <label for="gname">Given Name (Max 45 Characters)</label><br>
+        <input type="text" id="gname" name="gname"><br><br>
+
+        <label for="sname">Surname (Max 45 Characters)</label><br>
+        <input type="text" id="sname" name="sname" ><br><br>
+
+        <label for="dob">Date of Birth (DD/MM/YYYY)</label><br>
+        <input type="text" id="dob" name="dob" placeholder="DD/MM/YYYY"><br><br>
+
+        <label for="email">E-mail Id (Max 30 Characters)</label><br>
+        <input type="email" id="email" name="email"><br><br>
+
+        <label>18+ </label><br>
+        <input type="radio" name="sameemail" value="yes"> Yes
+        <input type="radio" name="sameemail" value="no"> No
+        <br><br>
+
+        <label for="loginid">Login Id</label><br>
+        <input type="text" id="loginid" name="loginid">
+        <button type="button">Check Availability</button>
+        <br><br>
+
+        <label for="password">Password</label><br>
+        <input type="password" id="password" name="password">
+    
+        <br><br>
+
+        <label for="cpassword">Confirm Password</label><br>
+        <input type="password" id="cpassword" name="cpassword"><br><br>
+
+        <label for="hint">Hint Question</label><br>
+        <select id="hint" name="hint">
+            <option value="">-- Select --</option>
+            <option value="pet">Your first pet's name?</option>
+            <option value="school">Your first school?</option>
+            <option value="city">City of birth?</option>
+        </select><br><br>
+
+        <label for="hinta">Hint Answe</label><br>
+        <input type="text" id="hinta" name="hinta"><br><br>
+
+        <br><br>
+
+        <input type="submit" value="Register">
+    </form>
+
+
+</body>
+
+</html>
